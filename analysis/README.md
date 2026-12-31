@@ -125,14 +125,6 @@ Drag coefficient is about 1.54 on a 0.0134 m² frontal area, with about ±30 % u
 | Width | Shield reaches about 40 mm past the bar end | Allow about 80 mm extra overall in traffic |
 | Vibration and fatigue | Not analysed | Staged test rides with inspections |
 
-Proposed checks before a first ride (not a certification standard):
-
-- Hang 10 kg at the shield centre for 1 minute: no permanent bend, under 10 mm deflection.
-- Turn to both locks: no contact with tank, mirrors, cables or fairing.
-- Pull both levers fully: clear of the guard even when it is pushed rearward.
-- Open and release the throttle: it snaps shut at every steering angle.
-- Push down on the free end: the guard does not rotate on the bar.
-- Ride 5 km off public roads, then inspect screws, clips and ring. Repeat at 50 km and 250 km.
 
 ## Limitations
 
