@@ -97,6 +97,8 @@ Other hit positions, per 100 N on the PLA guard (custom solver):
 
 ## Airflow
 
+Code and more images: [cfd/](../cfd/README.md). One run per case; the other speeds are scaled from it.
+
 The guard halves the air speed ahead of the hand, with under 6 N of drag up to 80 km/h. Air at 30 °C (1.164 kg/m³).
 
 | Speed | Guard drag | Air speed ahead of hand, no guard | With guard |

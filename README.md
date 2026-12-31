@@ -64,6 +64,12 @@ PETG was not simulated. A rough estimate puts failure of a printed backbone at 2
 
 Full method, figures and Fusion reports: [analysis/](analysis/README.md).
 
+## Airflow
+
+[![3D streamlines with and without the guard](cfd/images/streamlines_3d.png)](cfd/README.md)
+
+The air just ahead of the hand slows to about half. Code, results and limits: [cfd/](cfd/README.md).
+
 ## Licence
 
 © 2026 Rishab Iyer. **All rights reserved.** Personal, non-commercial use is allowed under the terms in [LICENSE](LICENSE). Selling or redistributing the files or parts is not.
