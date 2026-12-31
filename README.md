@@ -32,7 +32,7 @@ Between academics and work, finding time to sit down and CAD it from scratch was
 
 **Hardware:** 2 × M4 × 16 countersunk screws (ISO 10642). The bar-end bolt may need to be about 5 mm longer than stock, so check yours.
 
-**Fit:** designed around a Pulsar P150 handlebar fitted to the N160. Measure your own bar before printing.
+**Fit:** designed around a Pulsar P150 Single Disc, 2022-23 handlebar (JR151053 | 56JR9J4X) fitted to the N160. Measure your own bar before printing.
 
 ## Printing
 
