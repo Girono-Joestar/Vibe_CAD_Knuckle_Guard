@@ -26,11 +26,11 @@ I also wanted to explore the Fusion MCP with Claude. That's where **vibe CADing*
 | File | Size (mm) | Estimated print weight, with supports |
 |---|---|---|
 | [`stl/Backbone_6061.stl`](stl/Backbone_6061.stl) | 113 × 168 × 36 | ~60 g |
-| [`stl/Shield.stl`](stl/Shield.stl) | 200 × 83.5 × 104.7 | ~77 g |
+| [`stl/Shield.stl`](stl/Shield.stl) | 194 × 183.5 × 104.8 | ~99 g |
 
 `6061` is the component name from the CAD model; the printing advice below is for plastic.
 
-**Hardware:** 2 × M4 × 16 countersunk screws (ISO 10642). The bar-end bolt may need to be about 5 mm longer than stock, so check yours.
+**Hardware:** 2 × M4 × 16 countersunk screws (ISO 10642). The bar-end bolt passes through both the backbone ring and the shield ring (10 mm together), so it needs to be longer than stock. Check yours.
 
 **Fit:** designed around a Pulsar P150 Single Disc, 2022-23 handlebar (JR151053 | 56JR9J4X) fitted to the N160. Measure your own bar before printing.
 
@@ -48,10 +48,12 @@ The STL files are in model orientation, so orient them in your slicer. Both fit 
 ## Assembly
 
 1. Clip the shield onto the backbone, then heat each M4 screw and press it into place.
-2. Mount the backbone ring at the bar end with the bar-end bolt.
+2. Mount the backbone ring at the bar end, put the shield ring on its outer face, and pass the bar-end bolt through both.
 3. Before riding, check full steering lock and lever travel.
 
 ## Strength
+
+The analysis, airflow results and images in this repo were made with the earlier shield, before it was joined to the bar end.
 
 Fusion 360 static analysis with 100 N at the centre of the shield:
 
