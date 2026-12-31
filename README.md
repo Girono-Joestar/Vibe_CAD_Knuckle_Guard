@@ -25,8 +25,8 @@ I also wanted to explore the Fusion MCP with Claude. That's where **vibe CADing*
 
 | File | Size (mm) | Estimated print weight, with supports |
 |---|---|---|
-| [`stl/Backbone_6061.stl`](stl/Backbone_6061.stl) | 113 × 168 × 36 | ~60 g |
-| [`stl/Shield.stl`](stl/Shield.stl) | 194 × 183.5 × 104.8 | ~99 g |
+| [`stl/Backbone_6061.stl`](stl/Backbone_6061.stl) | 113 × 168 × 36 | ~57 g |
+| [`stl/Shield.stl`](stl/Shield.stl) | 194 × 183.5 × 104.7 | ~96 g |
 
 `6061` is the component name from the CAD model; the printing advice below is for plastic.
 
@@ -53,7 +53,7 @@ The STL files are in model orientation, so orient them in your slicer. Both fit 
 
 ## Strength
 
-The analysis, airflow results and images in this repo were made with the earlier shield, before it was joined to the bar end.
+The analysis, airflow results and images in this repo were made with an earlier version of the design, before the shield was joined to the bar end.
 
 Fusion 360 static analysis with 100 N at the centre of the shield:
 
