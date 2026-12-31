@@ -2,8 +2,24 @@
 
 3D-printable, bar-end mounted knuckle guard for the **Bajaj Pulsar N160 USD Single Seat**, with a Voronoi-patterned shield. Right-hand side. Designed in Fusion 360.
 
+![Front face of the shield, with Voronoi cut-outs and red accents](images/front_face.png)
+
 > **Wind and splash protection only. Not crash protection.**
 > Status: not yet printed or fit-tested.
+
+## Why I made this
+
+Ever since I bought my first bike, I've wanted to add knuckle guards, for both protection and looks. As a mechanical engineer I didn't want just any off-the-shelf part. I wanted to design my own.
+
+Between academics and work, finding time to sit down and CAD it from scratch was always a challenge. That's where **vibe CADing** came in: I designed this one by prompting Claude inside Autodesk Fusion (through the Fusion connector), without modelling it by hand. Pair that with affordable 3D printing, and the gap between having an idea and holding it gets a lot smaller.
+
+## The design
+
+| Assembled | Inside, with the two screws |
+|:---:|:---:|
+| <img src="images/iso.png" alt="Isometric view of the guard" width="320"> | <img src="images/inside.png" alt="Inside view showing the backbone and screws" width="420"> |
+
+<p align="center"><img src="images/top.png" alt="Top view showing the path of the backbone from bar end to shield" width="520"><br><em>Top view: from the bar end, around the lever, to the shield</em></p>
 
 ## Parts
 
