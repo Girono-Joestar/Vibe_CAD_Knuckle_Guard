@@ -1,2 +1,51 @@
 # Vibe_CAD_Knuckle_Guard
-3D-printable bar-end knuckle guard with a Voronoi-patterned shield for the Bajaj Pulsar N160 USD Single Seat. Designed in Fusion 360. Wind and splash protection only, not crash protection.
+
+3D-printable, bar-end mounted knuckle guard for the **Bajaj Pulsar N160 USD Single Seat**, with a Voronoi-patterned shield. Right-hand side. Designed in Fusion 360.
+
+> **Wind and splash protection only. Not crash protection.**
+> Status: not yet printed or fit-tested.
+
+## Parts
+
+| File | Size (mm) | Estimated print weight, with supports |
+|---|---|---|
+| [`stl/Backbone_6061.stl`](stl/Backbone_6061.stl) | 113 × 168 × 36 | ~60 g |
+| [`stl/Shield.stl`](stl/Shield.stl) | 200 × 83.5 × 104.7 | ~77 g |
+
+`6061` is the component name from the CAD model; the printing advice below is for plastic.
+
+**Hardware:** 2 × M4 × 16 countersunk screws (ISO 10642). The bar-end bolt may need to be about 5 mm longer than stock, so check yours.
+
+**Fit:** designed around a Pulsar P150 handlebar fitted to the N160. Measure your own bar before printing.
+
+## Printing
+
+| | Backbone | Shield |
+|---|---|---|
+| Material | PETG | PETG |
+| Walls / infill | 100 % infill | 3 walls, 15 % infill |
+| Orientation | Flat | Tilted, front face down |
+| Supports and brim | Yes | Yes |
+
+The STL files are in model orientation, so orient them in your slicer. Both fit a 220 × 220 mm bed.
+
+## Assembly
+
+1. Heat each M4 screw and press it into place through the backbone and shield.
+2. Mount the backbone ring at the bar end with the bar-end bolt.
+3. Before riding, check full steering lock and lever travel.
+
+## Strength
+
+Fusion 360 static analysis with 100 N at the centre of the shield:
+
+| Material | Safety factor | Displacement |
+|---|---|---|
+| PLA | 0.23 (fails) | 124 mm |
+| Aluminium 6061 | 1.23 | 6.17 mm |
+
+PETG was not simulated. A rough estimate puts failure of a printed backbone at 20 to 50 N, so expect it to break in a fall or a knock.
+
+## Licence
+
+© 2026 Rishab Iyer. **All rights reserved.** Personal, non-commercial use is allowed under the terms in [LICENSE](LICENSE). Selling or redistributing the files or parts is not.
