@@ -11,7 +11,7 @@
 
 Ever since I bought my first bike, I've wanted to add knuckle guards, for both protection and looks. As a mechanical engineer I didn't want just any off-the-shelf part. I wanted to design my own.
 
-Between academics and work, finding time to sit down and CAD it from scratch was always a challenge. That's where **vibe CADing** came in: I designed this one by prompting Claude inside Autodesk Fusion (through the Fusion connector), without modelling it by hand. Pair that with affordable 3D printing, and the gap between having an idea and holding it gets a lot smaller.
+I also wanted to explore the Fusion MCP with Claude. That's where **vibe CADing** came in: I designed this one by prompting Claude inside Autodesk Fusion, without modelling it by hand. Pair that with affordable 3D printing, and the gap between having an idea and holding it gets a lot smaller.
 
 ## The design
 
