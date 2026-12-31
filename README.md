@@ -1,6 +1,6 @@
 # Vibe_CAD_Knuckle_Guard
 
-3D-printable, bar-end mounted knuckle guard for the **Bajaj Pulsar N160 USD Single Seat**, with a Voronoi-patterned shield. Right-hand side. Designed in Fusion 360.
+3D-printable, bar-end mounted knuckle guard for the **Bajaj Pulsar N160 USD Single Seat**, with a Voronoi-patterned shield. Designed in Fusion 360.
 
 ![Front face of the shield, with Voronoi cut-outs and red accents](images/front_face.png)
 
