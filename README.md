@@ -31,7 +31,7 @@ The STL files are in model orientation, so orient them in your slicer. Both fit 
 
 ## Assembly
 
-1. Heat each M4 screw and press it into place through the backbone and shield.
+1. Clip the shield onto the backbone, then heat each M4 screw and press it into place.
 2. Mount the backbone ring at the bar end with the bar-end bolt.
 3. Before riding, check full steering lock and lever travel.
 
@@ -45,6 +45,8 @@ Fusion 360 static analysis with 100 N at the centre of the shield:
 | Aluminium 6061 | 1.23 | 6.17 mm |
 
 PETG was not simulated. A rough estimate puts failure of a printed backbone at 20 to 50 N, so expect it to break in a fall or a knock.
+
+Full method, figures and Fusion reports: [analysis/](analysis/README.md).
 
 ## Licence
 
